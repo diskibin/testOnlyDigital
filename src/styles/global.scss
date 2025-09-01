@@ -1,0 +1,19 @@
+.App {
+    background-color: #F4F5F9;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+}
+
+@media (max-width: 768px) {
+    .dotsMain, .selectedTextArea, .lines-container {
+        visibility: hidden;
+    }
+}

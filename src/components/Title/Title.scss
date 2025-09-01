@@ -1,0 +1,63 @@
+.title {
+  display: flex;
+  position: absolute;
+  left: 12.5vw;
+  margin-bottom: 55vh;
+  border-width: 5px;
+  border-style: solid;
+  border-color: transparent;
+  border-image: linear-gradient(to bottom, #3877EE, #EF5DA8) 0 0 0 1;
+}
+
+.titleText {
+  color: #42567A;
+  margin-top: 0;
+  margin-bottom: 0;
+  margin-left: 95px;
+  font-family: "PT Sans", sans-serif;
+  font-weight: bold;
+  font-style: normal;
+  font-size: 56px;
+  white-space: pre-wrap;
+}
+
+@media (max-width: 768px) {
+  .titleText {
+    font-size: 26px;
+    margin-left: 20px;
+  }
+  .title {
+    position: absolute;
+    left: 0;
+    border: none;
+    margin-bottom: 73vh;
+  }
+}
+
+@media (min-width: 769px) {
+  .titleText {
+    font-size: 36px;
+    margin-left: 65px;
+  }
+}
+
+@media (min-width: 991px) {
+  .titleText {
+    font-size: 46px;
+    margin-left: 80px;
+  }
+}
+
+@media (min-width: 1300px) {
+  .titleText {
+    font-size: 50px;
+    margin-left: 88px;
+  }
+}
+
+@media (min-width: 1600px) {
+  .titleText {
+    font-size: 56px;
+    margin-left: 95px;
+  }
+}

@@ -1,0 +1,63 @@
+.buttons {
+  position: absolute;
+  left: 12.5vw;
+  margin-top: 44vh;
+  padding-left: 100px;
+}
+
+.buttonsText {
+  color: #42567A;
+  margin: 0;
+  font-family: "PT Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 14px;
+}
+
+.button {
+  background-color: #F4F5F9;
+  border-width: 1px;
+  border-style: solid;
+  border-color: rgba(66, 86, 122, 0.5);
+  text-align: center;
+  color: rgb(66, 86, 122);
+  font-family: "PT Sans", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 20px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.button:hover {
+  background-color: white;
+}
+
+.button:disabled {
+  border-color: rgba(66, 86, 122, 0.2);
+  color: rgba(66, 86, 122, 0.2);
+  cursor: auto;
+}
+
+.buttonLeft {
+  margin-right: 20px;
+}
+
+@media (max-width: 768px) {
+  .buttons {
+    position: absolute;
+    left: 0;
+    padding-left: 20px;
+    margin-top: 90vh;
+  }
+  .button {
+    width: 30px;
+    height: 30px;
+  }
+  .buttonLeft {
+    margin-right: 10px;
+  }
+}

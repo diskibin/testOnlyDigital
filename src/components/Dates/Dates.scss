@@ -1,0 +1,60 @@
+.dates {
+  display: flex;
+}
+
+.dateText {
+  font-family: "PT Sans", sans-serif;
+  font-weight: bold;
+  font-style: normal;
+  font-size: 200px;
+}
+
+.rightDateText {
+  color: #de66a7;
+  margin-left: 2vw;
+}
+
+.leftDateText {
+  color: #615dec;
+  margin-right: 2vw;
+}
+
+@media (max-width: 768px) {
+  .dateText {
+    font-size: 80px;
+  }
+  .dates {
+    position: absolute;
+    margin-bottom: 34vh;
+  }
+}
+
+@media (max-width: 400px) {
+  .dateText {
+    font-size: 50px;
+  }
+}
+
+@media (min-width: 769px) {
+  .dateText {
+    font-size: 100px;
+  }
+}
+
+@media (min-width: 991px) {
+  .dateText {
+    font-size: 150px;
+  }
+}
+
+@media (min-width: 1300px) {
+  .dateText {
+    font-size: 180px;
+  }
+}
+
+@media (min-width: 1600px) {
+  .dateText {
+    font-size: 200px;
+  }
+}

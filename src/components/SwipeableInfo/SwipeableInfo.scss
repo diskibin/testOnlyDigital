@@ -1,0 +1,142 @@
+.swipeableInfoArea {
+    display: flex;
+    position: absolute;
+    width: 75vw;
+    margin-top: 72vh;
+}
+
+.swiper {
+    cursor: pointer;
+}
+
+.swiper-slide {
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    padding: 0 10px;
+    max-height: 18vh;
+}
+
+.swiper-pagination {
+    visibility: hidden;
+}
+
+.swiperSlideYear {
+    color: #3877EE;
+    margin: 0;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 25px;
+}
+
+.swiperSlideText {
+    color: #42567A;
+    margin: 0;
+    padding-top: 15px;
+    font-family: "PT Sans", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+}
+
+.swipeableButtonArea {
+    justify-content: center;
+    align-content: center;
+    margin: 20px;
+}
+
+.swipeableButton {
+    background-color: white;
+    justify-content: center;
+    align-content: center;
+    text-align: center;
+    color: rgb(66, 86, 122);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 5px 5px 10px rgba(56, 119, 238, 0.06);
+}
+
+.swipeableButtonText {
+    color: #3877EE;
+    margin: 0;
+    font-family: "PT Sans", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 20px;
+}
+
+@media (max-width: 768px) {
+    .swiperSlideYear {
+        font-size: 16px;
+    }
+    .swiperSlideText {
+        font-size: 14px;
+    }
+    .swipeableButtonArea {
+        visibility: hidden;
+        margin: 0;
+    }
+    .swipeableInfoArea {
+        width: 100vw;
+        margin-top: 45vh;
+    }
+    .swipeableButton {
+        width: 10px;
+    }
+    .swiper {
+        border-top: 1px solid #C7CDD9;
+        padding-top: 5vh;
+    }
+    .swiper-slide {
+        height: 40vh;
+        max-height: 40vh;
+    }
+    .swiper-slide-next {
+        opacity: 0.5;
+    }
+    .swiper-pagination {
+        visibility: visible;
+    }
+    .swiper-pagination-bullet {
+        background-color: #42567A;
+    }
+}
+
+@media (min-width: 769px) {
+    .swiperSlideYear {
+        font-size: 17px;
+    }
+    .swiperSlideText {
+        font-size: 14px;
+    }
+}
+
+@media (min-width: 991px) {
+    .swiperSlideYear {
+        font-size: 20px;
+    }
+    .swiperSlideText {
+        font-size: 16px;
+    }
+}
+
+@media (min-width: 1300px) {
+    .swiperSlideYear {
+        font-size: 22px;
+    }
+    .swiperSlideText {
+        font-size: 18px;
+    }
+}
+
+@media (min-width: 1600px) {
+    .swiperSlideYear {
+        font-size: 25px;
+    }
+    .swiperSlideText {
+        font-size: 20px;
+    }
+}
